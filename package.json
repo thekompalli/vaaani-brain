@@ -1,0 +1,9 @@
+{
+  "name": "vaaani",
+  "private": true,
+  "scripts": {
+    "dev:api": "uvicorn vaaani_api.main:app --reload --app-dir apps/api/src --port 8000",
+    "dev:web": "npm run dev --prefix apps/web"
+  }
+}
+

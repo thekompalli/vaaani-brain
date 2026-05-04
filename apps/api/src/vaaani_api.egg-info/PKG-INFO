@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: vaaani-api
+Version: 0.1.0
+Summary: Vaaani Brain API
+Requires-Python: >=3.11
+Requires-Dist: fastapi>=0.115.0
+Requires-Dist: uvicorn[standard]>=0.30.0
+Requires-Dist: sqlalchemy>=2.0.0
+Requires-Dist: pydantic-settings>=2.4.0
+Requires-Dist: python-multipart>=0.0.9
+Requires-Dist: httpx>=0.27.0
+Requires-Dist: qdrant-client>=1.16.0
+Provides-Extra: cognee
+Requires-Dist: cognee>=1.0.0; extra == "cognee"
